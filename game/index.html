@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duel at Dusk — two-player rooftop fighting</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #171019; height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-height: 100vh; }
+  canvas { width: min(96vw, 1280px); height: auto; aspect-ratio: 16 / 9; background: #241528; border-radius: 6px; box-shadow: 0 12px 48px rgba(0,0,0,.55); }
+  #status { color: #cdb8d8; font: 14px/1.4 system-ui, sans-serif; text-align: center; max-width: 1280px; padding: 0 12px; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="status" role="status">Duel at Dusk — Player 1: A/D move, W jump, S crouch, F jab, G heavy. Player 2: arrow keys, K jab, L heavy. Hold away from your rival to block. Keys 1 and 2 hand a side to the CPU.</div>
+<script type="module" src="./src/game.js"></script>
+</body>
+</html>
